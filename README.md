@@ -30,7 +30,9 @@ I am particularly interested in how **AI, IoT, and spatial computing** converge 
 
 ### Research
 
-Research collaborator at **:contentReference[oaicite:0]{index=0} (Xi'an Jiaotong–Liverpool University · 西交利物浦大学, Suzhou, China)**
+
+**Research collaborator** at [Xi'an Jiaotong–Liverpool University · 西交利物浦大学](https://www.xjtlu.edu.cn) *(Suzhou, China)*
+
 
 Contributing to applied research in intelligent systems, multimodal AI architectures, and hardware-aware optimization for real-world deployment.
 
