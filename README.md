@@ -1,67 +1,111 @@
-<h1 align="center">José Manuel Cortes Cerón</h1>
+<h1 align="center">José Manuel Cortés Cerón</h1>
 
 <p align="center">
-  Information Technology Engineering Student | ITSOEH<br>
-  Applied Researcher in AI, Robotics, and IoT | Founder of <a href="https://github.com/orgbitbybitdevs">@bitbybit</a>
+  ICT Engineering Student @ ITSOEH | Academic Exchange @ XJTLU, China<br>
+  Applied AI · Robotics · Embedded Systems · Software Engineering
 </p>
 
 <p align="center">
-  Focused on intelligent architectures, high-performance edge computing, and data-driven development.
+  Building intelligent systems where software, hardware, and human interaction meet.
 </p>
 
 ---
 
 ### Profile
-I am an applied technologist with experience in software engineering, computer graphics, and embedded systems. My work merges low-level computation with user-centered design to create scalable, efficient, and perceptually intelligent systems.
 
-* **VEX Robotics Specialist:** Lead programmer at ITSOEH, specializing in control algorithms, data flow optimization, and hardware–software integration.
-* **Founder @ <a href="https://github.com/orgbitbybitdevs">bitbybit</a>:** Leading an open-source initiative dedicated to democratizing high-level programming and AI education.
-* **Academic Stay:** Upcoming research residency at Xi'an Jiaotong-Liverpool University (XJTLU), Suzhou, China (Fall 2026).
+I am an ICT Engineering student at the Instituto Tecnológico Superior del Occidente del Estado de Hidalgo (ITSOEH), Mexico, with an academic exchange at Xi'an Jiaotong–Liverpool University (XJTLU), China.
+
+My work sits at the intersection of software engineering, applied AI, robotics, and connected systems. I enjoy engineering complete solutions—from embedded firmware and hardware integration to AI inference, backend services, and interactive interfaces—with an emphasis on sound architecture, measurable performance, and reliable behavior.
+
+* **Applied Engineering:** Developing interdisciplinary projects involving autonomous robotics, IoT, embedded systems, and intelligent applications.
+* **Founder @ <a href="https://github.com/orgbitbybitdevs">bitbybit</a>:** Building an open-source initiative focused on accessible programming and AI education.
+* **VEX V5 Developer:** Contributed to robotics software and control development at ITSOEH. Team results include 2nd place in the national Push Back competition and 6th place in High Stakes.
+* **IBM Z Student Ambassador:** Supporting technical learning and engagement with the IBM Z ecosystem.
 
 ---
 
 ### Research & Academic Work
-**Research Collaborator** at [Xi'an Jiaotong–Liverpool University](https://www.xjtlu.edu.cn)
 
-Contributing to applied research in multimodal AI architectures and hardware-aware optimization for real-world deployment.
+**Academic Exchange** at [Xi'an Jiaotong–Liverpool University](https://www.xjtlu.edu.cn), China.
 
-**Key Focus Areas:**
-* **Multimodal Vision-Language Inference:** Optimization of VLM pipelines for real-time execution.
-* **Edge AI Acceleration:** Quantization and deployment using ONNX and TensorRT.
-* **Embedded Intelligence:** Robotics control and human-machine interaction modeling.
-* **Health-Tech:** Robotic arm diagnostics (Arm Health AI).
-* **Distributed Systems:** Scalable AI system design for production environments.
+Working across engineering disciplines on projects that connect autonomous systems, embedded intelligence, IoT, and applied software development. My approach combines system-level architecture with practical implementation, integration, and validation.
+
+**Research & Technical Interests:**
+
+* **Autonomous Robotics:** Navigation systems, mission orchestration, robotics integration, and human-robot interaction.
+* **Applied AI & Edge Inference:** Vision-language models, GPU-aware execution, model optimization, and local inference.
+* **Embedded & IoT Systems:** Real-time telemetry, microcontroller firmware, device communication, and hardware-software integration.
+* **Reliable Systems:** Fault detection, state-machine design, recovery workflows, and secure device communication.
+* **Interactive 3D & Digital Heritage:** Real-time rendering, physically based materials, and spatial interfaces.
 
 ---
 
 ### Core Competencies
-* **Languages:** C, C++, Python (Advanced), JavaScript (ES6+).
-* **AI & Computer Vision:** PyTorch, ONNX Runtime, TensorRT, Moondream/LLaVA deployment.
-* **Robotics & IoT:** VEX V5 (C++/VEXos), MQTT, ESP32, Cisco Networking.
-* **Web & Graphics:** React, Node.js, Three.js (WebGL/PBR Rendering), Material 3 Design.
+
+* **Programming:** C, C++, Python, JavaScript, Kotlin.
+* **AI & Inference:** PyTorch, ONNX Runtime, TensorRT, Transformers.js, WebGPU, Vision-Language Models.
+* **Robotics & Embedded Systems:** Unitree Go2 EDU, VEX V5, ESP32, STM32, MQTT.
+* **Web & Computer Graphics:** React, Node.js, Three.js, WebGL, PBR rendering, Blender.
+* **Systems & Infrastructure:** Linux, GPU computing, networking, SSH, containerized development, system administration.
 
 ---
 
 ### Selected Projects
 
-#### HelioSync
-Smart platform for solar monitoring and tracking. Integrated IoT telemetry with real-time data visualization to maximize energy efficiency through hardware-software synchronization.
-`IoT` • `Real-time Data` • `Embedded Systems` • `Optimization`
+#### RIVO — Autonomous Campus Robotics
+
+Leading research and systems architecture for a campus-oriented autonomy platform built around the Unitree Go2 EDU. The project explores campus assistance workflows through robotics integration, navigation, mission orchestration, telemetry, and edge-device development.
+
+`Unitree Go2 EDU` • `Autonomous Systems` • `Robotics` • `IoT` • `System Architecture`
 
 #### Vision-Language Runtime
-Production-ready multimodal inference runtime for real-time execution of Vision-Language Models. Designed for GPU-accelerated, low-latency visual reasoning and edge deployment scenarios.
-`Python` • `Computer Vision` • `Multimodal AI` • `TensorRT` • `Edge AI`
+
+A browser-based vision-language inference runtime built around FastVLM-0.5B. It uses WebGPU, Transformers.js, and ONNX Runtime to analyze camera input locally, keeping visual data on the device while enabling GPU-accelerated inference.
+
+[Repository](https://github.com/deepdevjose/Vision-Language-Runtime)
+
+`JavaScript` • `WebGPU` • `FastVLM` • `Transformers.js` • `ONNX Runtime`
 
 #### Virtual Museum of Byron Gálvez
-Photorealistic web-based gallery leveraging PBR rendering and spatial interaction. Developed to preserve and showcase the artistic legacy of Byron Gálvez through high-performance web graphics.
-`Three.js` • `WebGL` • `3D Rendering` • `Cultural Technology`
+
+An interactive 3D museum experience dedicated to Mexican artist Byron Gálvez. The project combines architectural reconstruction, spatial navigation, physically based materials, and optimized browser rendering to make cultural heritage accessible through the web.
+
+[Repository](https://github.com/deepdevjose/Byron-s-virtual-museum)
+
+`Three.js` • `WebGL` • `3D Rendering` • `PBR` • `Digital Heritage`
+
+#### HelioSync
+
+A solar monitoring and tracking platform that combines ESP32 telemetry, Firebase services, and 3D visualization. It interprets system behavior and supports panel-orientation decisions through connected hardware and a user-centered interface.
+
+[Repository](https://github.com/deepdevjose/HelioSync)
+
+`ESP32` • `IoT` • `React` • `Firebase` • `Three.js`
+
+#### InMotion — Safety-Oriented Embedded Systems
+
+An academic infusion-pump prototype exploring fault-aware system architecture. It combines an STM32 safety controller, an ESP32-S3 gateway, anomaly detection, state-machine control, and structured recovery workflows.
+
+`STM32` • `ESP32-S3` • `Embedded Systems` • `Anomaly Detection` • `System Safety`
+
+---
+
+### Research Infrastructure
+
+#### SMAL — GPU-Accelerated Engineering Workstation
+
+Designed and administer a shared Linux research workstation for engineering and AI development. The environment uses Fedora Linux, NVIDIA GPU computing, isolated user accounts, and remote-access tooling to support collaborative development.
+
+`Fedora Linux` • `NVIDIA CUDA` • `GPU Computing` • `SSH` • `Tailscale` • `System Administration`
 
 ---
 
 ### Contact & Links
+
 <p align="left">
-  <a href="https://linkedin.com/in/josemanuelcortesceron" target="_blank">LinkedIn</a> • 
-  <a href="https://github.com/deepdevjose" target="_blank">GitHub</a> • 
+  <a href="https://josepo-s-portfolio.pages.dev/" target="_blank">Portfolio</a> •
+  <a href="https://linkedin.com/in/josemanuelcortesceron" target="_blank">LinkedIn</a> •
+  <a href="https://github.com/deepdevjose" target="_blank">GitHub</a> •
   <a href="mailto:deepdevjose@itsoeh.edu.mx">Email</a>
 </p>
 
