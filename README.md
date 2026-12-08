@@ -18,6 +18,7 @@ I am an ICT Engineering student at the Instituto Tecnológico Superior del Occid
 My work sits at the intersection of software engineering, applied AI, robotics, and connected systems. I enjoy engineering complete solutions—from embedded firmware and hardware integration to AI inference, backend services, and interactive interfaces—with an emphasis on sound architecture, measurable performance, and reliable behavior.
 
 * **Applied Engineering:** Developing interdisciplinary projects involving autonomous robotics, IoT, embedded systems, and intelligent applications.
+* **Project Lead & Systems Architect — Retrievr:** Leading the system-level design of a campus-oriented autonomous quadruped delivery platform.
 * **Founder @ <a href="https://github.com/orgbitbybitdevs">bitbybit</a>:** Building an open-source initiative focused on accessible programming and AI education.
 * **VEX V5 Developer:** Contributed to robotics software and control development at ITSOEH. Team results include 2nd place in the national Push Back competition and 6th place in High Stakes.
 * **IBM Z Student Ambassador:** Supporting technical learning and engagement with the IBM Z ecosystem.
@@ -52,11 +53,17 @@ Working across engineering disciplines on projects that connect autonomous syste
 
 ### Selected Projects
 
-#### RIVO — Autonomous Campus Robotics
+#### Retrievr — Autonomous Quadruped Delivery Platform
 
-Leading research and systems architecture for a campus-oriented autonomy platform built around the Unitree Go2 EDU. The project explores campus assistance workflows through robotics integration, navigation, mission orchestration, telemetry, and edge-device development.
+Leading research and systems architecture for a campus-oriented autonomous delivery platform built around the Unitree Go2 EDU. Retrievr is organized as a modular robotics project, combining a secure cargo enclosure, autonomous navigation, and a battery-swapping station to support delivery workflows across university campuses.
 
-`Unitree Go2 EDU` • `Autonomous Systems` • `Robotics` • `IoT` • `System Architecture`
+**Project organization:** <a href="https://github.com/RetrievrGo">RetrievrGo on GitHub</a>
+
+* <a href="https://github.com/RetrievrGo/retrievr-box">retrievr-box</a> — Modular cargo enclosure for secure item delivery.
+* <a href="https://github.com/RetrievrGo/retrievr-nav">retrievr-nav</a> — Autonomous mapping, path planning, and campus delivery routes.
+* <a href="https://github.com/RetrievrGo/retrievr-swap">retrievr-swap</a> — Battery-swapping station design for extended robot operation.
+
+`Unitree Go2 EDU` • `Autonomous Robotics` • `Navigation` • `Mechanical Design` • `Embedded Systems`
 
 #### Vision-Language Runtime
 
