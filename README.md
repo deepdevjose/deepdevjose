@@ -120,7 +120,7 @@ An interactive digital-heritage experience that combines architectural reconstru
 
 #### SMAL — GPU-Accelerated Engineering Workstation
 
-Designed and administer a shared Linux workstation for AI, robotics, and software development. The environment is based on Fedora Linux and NVIDIA GPU computing, with isolated user accounts, controlled shared storage, SSH access, and Tailscale-based remote connectivity.
+I designed and currently administer a shared Linux workstation for AI, robotics, and software development. The environment is based on Fedora Linux and NVIDIA GPU computing, with isolated user accounts, controlled shared storage, SSH access, and Tailscale-based remote connectivity.
 
 <sub>FEDORA LINUX · NVIDIA GPU COMPUTING · SYSTEM ADMINISTRATION · SSH · TAILSCALE</sub>
 
