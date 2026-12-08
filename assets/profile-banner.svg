@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="title desc">
+  <title id="title">Systems engineering profile banner</title>
+  <desc id="desc">Minimal technical grid with connected system nodes and geometric line work.</desc>
+  <rect width="1200" height="250" rx="18" fill="#F6F8FB"/>
+  <g stroke="#DCE4EE" stroke-width="1" opacity=".8">
+    <path d="M0 50H1200M0 100H1200M0 150H1200M0 200H1200"/>
+    <path d="M60 0V250M120 0V250M180 0V250M240 0V250M300 0V250M360 0V250M420 0V250M480 0V250M540 0V250M600 0V250M660 0V250M720 0V250M780 0V250M840 0V250M900 0V250M960 0V250M1020 0V250M1080 0V250M1140 0V250"/>
+  </g>
+  <path d="M54 46V204" stroke="#245B8F" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#21364D" font-family="Inter,Segoe UI,Arial,sans-serif">
+    <text x="82" y="76" font-size="13" font-weight="700" letter-spacing="3.4" fill="#52708F">ENGINEERING / SYSTEMS / RESEARCH</text>
+    <text x="82" y="126" font-size="31" font-weight="650" letter-spacing=".4">From architecture to implementation.</text>
+    <text x="82" y="160" font-size="16" fill="#63758A" letter-spacing=".8">APPLIED AI  ·  ROBOTICS  ·  EMBEDDED SYSTEMS  ·  EDGE COMPUTING</text>
+  </g>
+  <g fill="none" stroke="#7895B2" stroke-width="1.7" opacity=".95">
+    <path d="M790 126H890V74H970M890 126V180H1018M970 74H1080V116H1140M1018 180H1090V150H1140"/>
+    <path d="M970 74V36H1042M1018 180V218H1080"/>
+  </g>
+  <g fill="#F6F8FB" stroke="#527DA6" stroke-width="2">
+    <circle cx="790" cy="126" r="7"/>
+    <rect x="963" y="67" width="14" height="14" rx="3"/>
+    <rect x="1011" y="173" width="14" height="14" rx="3"/>
+    <circle cx="1140" cy="116" r="6"/>
+    <circle cx="1140" cy="150" r="6"/>
+    <circle cx="1042" cy="36" r="5"/>
+    <circle cx="1080" cy="218" r="5"/>
+  </g>
+  <g fill="#245B8F">
+    <circle cx="890" cy="126" r="4"/>
+    <circle cx="1080" cy="116" r="4"/>
+    <circle cx="1090" cy="150" r="4"/>
+  </g>
+  <text x="1144" y="232" text-anchor="end" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" letter-spacing="2" fill="#8A9AAC">SYSTEMS THINKING · ENGINEERING PRACTICE</text>
+</svg>
