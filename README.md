@@ -94,7 +94,7 @@ An academic infusion-pump prototype exploring fault-aware system architecture. I
 
 #### SMAL — GPU-Accelerated Engineering Workstation
 
-Designed and administer a shared Linux research workstation for engineering and AI development. The environment uses Fedora Linux, NVIDIA GPU computing, isolated user accounts, and remote-access tooling to support collaborative development.
+I designed and currently administer a shared Linux research workstation for engineering and AI development. The environment uses Fedora Linux, NVIDIA GPU computing, isolated user accounts, and remote-access tooling to support collaborative development.
 
 `Fedora Linux` • `NVIDIA CUDA` • `GPU Computing` • `SSH` • `Tailscale` • `System Administration`
 
